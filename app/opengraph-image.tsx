@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-export const alt = "Butowsky. Investments. Real estate. Artificial intelligence.";
+export const alt = "Keaton Butowsky. Investments. Real estate. Artificial intelligence.";
 
 export default function OpenGraphImage() {
   return new ImageResponse(

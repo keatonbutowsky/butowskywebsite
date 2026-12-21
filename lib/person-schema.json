@@ -1,0 +1,97 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://butowsky.com/#profilepage",
+      "url": "https://butowsky.com/",
+      "name": "Keaton Butowsky",
+      "inLanguage": "en-US",
+      "isPartOf": {
+        "@id": "https://butowsky.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://butowsky.com/#keaton"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://butowsky.com/#website",
+      "url": "https://butowsky.com/",
+      "name": "Keaton Butowsky",
+      "description": "Investments. Real estate. Artificial intelligence. The personal site of Keaton Butowsky.",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://butowsky.com/#keaton"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://butowsky.com/#keaton",
+      "name": "Keaton Butowsky",
+      "givenName": "Keaton",
+      "familyName": "Butowsky",
+      "url": "https://butowsky.com/",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://butowsky.com/#headshot",
+        "url": "https://butowsky.com/headshot/headshot.jpeg",
+        "contentUrl": "https://butowsky.com/headshot/headshot.jpeg",
+        "width": 400,
+        "height": 400,
+        "caption": "Keaton Butowsky"
+      },
+      "description": "Keaton Butowsky works in commercial real estate investments and AI implementation, and is an MBA candidate at the SMU Cox School of Business. He is based in Dallas, Texas.",
+      "jobTitle": "AI implementation lead",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "A confidential family office"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Vanderbilt University",
+          "sameAs": "https://www.vanderbilt.edu/"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "SMU Cox School of Business",
+          "sameAs": "https://www.smu.edu/cox"
+        }
+      ],
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Dani Ventures"
+      },
+      "knowsAbout": [
+        "Commercial real estate",
+        "Real estate investments",
+        "Multifamily",
+        "Medical office",
+        "Manufactured housing",
+        "Artificial intelligence",
+        "AI implementation"
+      ],
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Dallas, Texas"
+      },
+      "email": "mailto:keaton@butowsky.com",
+      "sameAs": [
+        "https://www.linkedin.com/in/keaton-butowsky/"
+      ],
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "name": "ULI Los Angeles: Masterclass on AI, Cowork (Masterclass: AI for CRE, Data to Deal)",
+          "url": "https://planning.org/events/activity/9337677/"
+        },
+        {
+          "@type": "WebSite",
+          "name": "CRE Education Modules",
+          "url": "https://cre.butowsky.com/"
+        }
+      ]
+    }
+  ]
+}
