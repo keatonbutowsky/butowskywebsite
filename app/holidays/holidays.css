@@ -149,14 +149,12 @@ html:has(.holiday-root) body {
 .holiday-scrim {
   pointer-events: none;
   position: absolute;
-  inset: 0 0 auto;
-  height: 38%;
+  inset: 0;
   background: linear-gradient(
     to bottom,
-    rgba(15, 22, 16, 0.52) 0%,
-    rgba(15, 22, 16, 0.4) 14%,
-    rgba(15, 22, 16, 0.18) 24%,
-    rgba(15, 22, 16, 0) 35%
+    rgba(10, 16, 12, 0.8) 0%,
+    rgba(10, 16, 12, 0.58) 16%,
+    rgba(10, 16, 12, 0) 34%
   );
 }
 
@@ -177,24 +175,20 @@ html:has(.holiday-root) body {
 }
 
 .holiday-eyebrow {
-  fill: #faf6ee;
-  font-size: 27px;
+  fill: #f8e8c4;
+  font-size: 32px;
   font-weight: 600;
-  letter-spacing: 0.16em;
-  paint-order: stroke fill;
-  stroke: rgba(15, 22, 16, 0.55);
-  stroke-width: 3.5px;
+  font-variation-settings: "wght" 600;
+  letter-spacing: 0.105em;
 }
 
 .holiday-headline {
-  fill: #faf6ee;
-  font-size: 84px;
+  fill: #fffdf8;
+  font-size: 86px;
   font-style: italic;
-  font-weight: 500;
-  letter-spacing: 0.012em;
-  paint-order: stroke fill;
-  stroke: rgba(15, 22, 16, 0.28);
-  stroke-width: 2.5px;
+  font-weight: 700;
+  font-variation-settings: "wght" 700;
+  letter-spacing: 0.008em;
 }
 
 .holiday-signature {
@@ -217,6 +211,7 @@ html:has(.holiday-root) body {
   font-size: clamp(1.35rem, 4.4vw, 1.7rem);
   font-style: italic;
   font-weight: 500;
+  font-variation-settings: "wght" 500;
   letter-spacing: 0.02em;
   line-height: 1.1;
   color: #2c261c;
@@ -227,6 +222,7 @@ html:has(.holiday-root) body {
   font-family: var(--font-holiday), "Palatino Linotype", Palatino, serif;
   font-size: 0.68rem;
   font-weight: 600;
+  font-variation-settings: "wght" 600;
   letter-spacing: 0.28em;
   text-transform: uppercase;
   color: #8a7340;

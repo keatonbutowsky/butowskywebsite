@@ -29,18 +29,39 @@ export default function HolidaysPage() {
             aria-label="Wishing you warmth and joy this season. Happy Holidays."
           >
             <defs>
+              <filter
+                id="holiday-text-shadow"
+                x="-25%"
+                y="-60%"
+                width="150%"
+                height="220%"
+                colorInterpolationFilters="sRGB"
+              >
+                <feGaussianBlur in="SourceAlpha" stdDeviation="8" result="softBlur" />
+                <feOffset in="softBlur" dx="0" dy="2.4" result="softOffset" />
+                <feFlood floodColor="#0a100c" floodOpacity="0.72" result="softFlood" />
+                <feComposite in="softFlood" in2="softOffset" operator="in" result="softShadow" />
+                <feGaussianBlur in="SourceAlpha" stdDeviation="1.35" result="tightBlur" />
+                <feFlood floodColor="#0a100c" floodOpacity="0.95" result="tightFlood" />
+                <feComposite in="tightFlood" in2="tightBlur" operator="in" result="tightShadow" />
+                <feMerge>
+                  <feMergeNode in="softShadow" />
+                  <feMergeNode in="tightShadow" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
               <path
                 id="holiday-eyebrow-arc"
-                d="M 64 122 Q 450 46 836 122"
+                d="M 42 128 Q 450 50 858 128"
                 fill="none"
               />
               <path
                 id="holiday-headline-arc"
-                d="M 78 216 Q 450 112 822 216"
+                d="M 70 220 Q 450 108 830 220"
                 fill="none"
               />
             </defs>
-            <text className="holiday-eyebrow">
+            <text className="holiday-eyebrow" filter="url(#holiday-text-shadow)">
               <textPath
                 href="#holiday-eyebrow-arc"
                 startOffset="50%"
@@ -49,7 +70,7 @@ export default function HolidaysPage() {
                 WISHING YOU WARMTH &amp; JOY THIS SEASON
               </textPath>
             </text>
-            <text className="holiday-headline">
+            <text className="holiday-headline" filter="url(#holiday-text-shadow)">
               <textPath
                 href="#holiday-headline-arc"
                 startOffset="50%"
