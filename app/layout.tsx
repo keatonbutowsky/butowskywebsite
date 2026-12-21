@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Inter, Overpass, Overpass_Mono } from "next/font/google";
-import personSchema from "@/lib/person-schema.json";
 import "./globals.css";
 
 const inter = Inter({
@@ -39,6 +38,9 @@ export const metadata: Metadata = {
     title: siteTitle,
     description: "Investments. Real estate. Artificial intelligence.",
   },
+  alternates: {
+    canonical: "https://butowsky.com/",
+  },
 };
 
 export default function RootLayout({
@@ -51,15 +53,6 @@ export default function RootLayout({
       lang="en"
       className={`${inter.variable} ${overpass.variable} ${overpassMono.variable}`}
     >
-      <head>
-        <link rel="canonical" href="https://butowsky.com/" />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(personSchema).replace(/</g, "\\u003c"),
-          }}
-        />
-      </head>
       <body>{children}</body>
     </html>
   );
